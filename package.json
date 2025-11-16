@@ -1,0 +1,23 @@
+{
+  "name": "funcionarios-oop",
+  "version": "1.0.0",
+  "description": "Proyecto de Programación Orientada a Objetos - Funcionarios, Profesores y Administrativos",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "tsc",
+    "start": "bun run dist/index.js"
+  },
+  "keywords": ["oop", "typescript", "bun", "herencia", "polimorfismo", "encapsulacion"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.2",
+    "chalk": "^5.3.0",
+    "figures": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}
